@@ -1,0 +1,124 @@
+/* TODAY 22/05/2025(THURSDAY) 
+ THIS IS OUR BOOKSKY PROJECT */
+ *{
+    margin: 0px;
+    padding: 0px;
+ }
+ body {
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+  font-style: normal;
+  /* background-color: rgb(49, 45, 49) */
+}
+.navbar{
+
+    background-color:#0fc4f1de;
+    padding: 10px;
+    color:black;
+}
+.container{
+    padding: 10px;
+}
+.book-cont{
+    padding: 15px;
+    width: 25%;
+    background-color: #0c0c0c;
+    color: white;
+    border-radius: 10px;
+    margin: 30px;
+    display: inline-block;
+    vertical-align: top;
+    /* The above line for whenever user add some box in webpage it adds top..not bottom */
+}
+.book-cont h2{
+    color: #0fc4f1de;
+}
+.book-cont button{
+background-color: #0fc4f1de;
+border-radius: 10px;
+padding-top: 5px;
+padding-bottom: 5px;
+padding-left: 10px;
+padding-right: 10px;
+border: 0px;
+margin-top: 10px;
+}
+.addbtn{
+    background-color: #0fc4f1de;
+    color: #0c0c0c;
+    border-radius: 100px;
+    padding-top: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 40px;
+    padding-bottom: 17px;
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+}
+
+.overlay{
+    background-color: black;
+    opacity: 0.8;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+.popupbox{
+    background-color: #0fc4f1de;
+    width: 30%;
+    padding: 40px;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    z-index: 2;
+    display: none;
+}
+.popupbox input{
+    background: transparent;
+    border: none;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border-bottom: solid black 2px;
+}
+.popupbox textarea{
+    background: transparent;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border: solid black 2px;
+}
+.popupbox input::placeholder{
+    color: black;
+}
+.popupbox textarea::placeholder{
+    color: black;
+}
+
+.popupbox button{
+    background-color: black;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: none;
+    margin: 5px;
+    border-radius: 5px;
+}
+/* The below style used to omit the white or grey outline that displays while user clicks the input(or the cursor points it) and
+textarea to write their notes..so we used outline: none */
+.popupbox input:focus{
+    outline: none;
+}
+.popupbox textarea:focus{
+    outline: none;
+}

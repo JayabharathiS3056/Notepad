@@ -1,0 +1,51 @@
+<!-- TODAY 22/05/2025(THURSDAY) 
+ THIS IS OUR BOOKSKY PROJECT -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKSKY</title>
+    <link rel="stylesheet" href="C:\Users\WELCOME\Documents\Program Files\js tutorials\BookSky Project\style.css">
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+</head>
+ <body>
+    
+<div class="navbar">
+    <h1>Booksky</h1>
+</div>
+
+<div class="container">
+<div class="book-cont">
+    <h2>BookSky Project</h2>
+    <h5>Done by Jayabharathi </h5>
+    <p>You can click the '+' button on right down side to write your notes!!
+        This project act as a Notepad application in  your mobile.It takes 2 hours to complete..I'm learning the basics of Javascript Language with HTML and CSS.
+    </p>
+    <button onclick="deletebook(event)">Delete</button>
+</div>
+
+</div>
+
+
+<div class="overlay"></div>
+<div class="popupbox">
+    <h2>Add Book</h2>
+    <form action="">
+        <input type="text" placeholder="Book Title" id="titleinput">
+        <input type="text" placeholder="Book Author" id="authorinput">
+        <textarea name="" placeholder="Short Descripton" id="textinput"></textarea>
+        <button id="addbookpop">Add</button>
+        <button id="discardpop">Discard</button>
+    </form>
+</div>
+
+<button class="addbtn" id="addpopupbtn">+</button>
+
+    <script src="script.js"></script>
+ </body>
+ </html>
+ 
